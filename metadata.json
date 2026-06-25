@@ -1,0 +1,6 @@
+{
+  "name": "Kalkulator Payroll",
+  "description": "Kalkulator penggajian karyawan (SaaS Payroll MVP) dengan perhitungan otomatis BPJS Ketenagakerjaan, BPJS Kesehatan, dan PPh 21 TER (Tarif Efektif Rata-rata) terbaru di Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
